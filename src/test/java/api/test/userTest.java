@@ -89,7 +89,6 @@ public void testGetUser() {
 	
 	@Test(priority=4)
 	public void testDeleteUser() {
-			
 			Response res=UserEndPoints.deleteUser(this.payload.getUsername());
 			res.then().log().all();
 			res.then().statusCode(200);
